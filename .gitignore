@@ -1,0 +1,18 @@
+# Dépendances Composer
+vendor/
+
+# Fichiers macOS
+.DS_Store
+
+# Fichiers IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Fichiers temporaires
+*.log
+*.tmp
+
+# Configuration locale
+config/local.php
